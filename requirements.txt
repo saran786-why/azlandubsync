@@ -1,0 +1,8 @@
+flask
+flask-cors
+openai-whisper
+argostranslate
+TTS
+moviepy
+pydub
+ffmpeg-python
